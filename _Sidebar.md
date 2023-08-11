@@ -1,1 +1,2 @@
 - [Home](https://github.com/murito-sudo/SocialMedia-API/wiki)
+- [How to run the app](https://github.com/murito-sudo/SocialMedia-API/wiki/How-to-run-the-app)
