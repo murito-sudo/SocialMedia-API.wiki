@@ -1,1 +1,1 @@
-[Home](https://github.com/murito-sudo/SocialMedia-API/wiki)
+- [Home](https://github.com/murito-sudo/SocialMedia-API/wiki)
